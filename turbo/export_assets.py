@@ -29,7 +29,7 @@ HERE = Path(__file__).resolve().parent
 WORK = HERE.parent / "work/turbo"
 CM = WORK / "coreml-io"
 OUT = WORK / "app/vi-turbo"
-SAMPLE = HERE.parents[1] / "bookmuse_ios/spikes/vieneu-nano/App/Sample.txt"
+SAMPLE = HERE / "sample.txt"
 if OUT.exists():
     shutil.rmtree(OUT)
 OUT.mkdir(parents=True)
@@ -126,6 +126,6 @@ c = model.config
     "ref_slot": c.audio_ref_slot_token_id, "audio_pad": c.audio_pad_token_id, "n_vq": c.n_vq, "hidden": c.hidden_size,
     "text_vocab": c.text_vocab_size, "audio_vocab": c.audio_vocab_size, "kv_rows": 48, "head_dim": 64, "cache": 384,
     "block": 64, "acoustic_rows": len(model.acoustic_decoder.layers) * 8, "acoustic_head_dim": 96, "slots": 17,
-    "codec_buckets": [32, 64, 96, 128], "samples_per_frame": 3840, "sample_rate": 48000,
+    "codec_buckets": [32, 64, 96, 128, 192], "samples_per_frame": 3840, "sample_rate": 48000,
 }))
 print("wrote", OUT, sorted(p.name for p in OUT.iterdir()))
