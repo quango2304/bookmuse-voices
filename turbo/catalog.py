@@ -15,7 +15,7 @@ CLONES = {
     "dang_khoa": ("hue_male_duyphuong_full_48k-fhg", "a"),
     "van_thanh": ("s_hochiminh_male_phapvan_book_vc", "c"),
     "ba_phuc": ("s_tiengiang_male_giongnamratnambo_story_vc", "b"),
-    "trung_hieu": ("s_vinhlong_male_hanhquang20260316220828233_story_vc", "b"),
+    "trung_hieu": ("s_vinhlong_male_hanhquang20260316220828233_story_vc", "a"),
     "ngoc_han": ("s_hochiminh_female_machvi_story_vc", "b"),
     "bao_tran": ("sg_female_thanhmai_yt_24k-pre", "a"),
 }
